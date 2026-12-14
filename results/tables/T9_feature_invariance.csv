@@ -1,0 +1,3 @@
+Model,degradation,feature_cosine_mean,feature_cosine_sd
+Baseline,blur L4,0.9336903,0.066396445
+DegraCon-DR (ours),blur L4,0.9690172,0.023512896

@@ -1,0 +1,22 @@
+# data, caches and training outputs
+deepdrid/
+cache/
+runs/
+*.pt
+*.npz
+*.log
+nohup.out
+
+# LaTeX build files
+*.aux
+*.blg
+*.out
+*.synctex.gz
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# office lock files
+.~*

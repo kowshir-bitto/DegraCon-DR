@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Statistical significance of DegraCon-DR against every other model.}
+\label{tab:T6\_significance}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Comparison & dQWK & dQWK\_95CI & p\_bootstrap & p\_McNemar & p\_DeLong\_ref & dQWK\_corrupt & p\_Wilcoxon\_corrupt \\
+\midrule
+DegraCon-DR vs ConvNeXt-T | Baseline (CE) & 0.0009 & [-0.036, 0.039] & 0.9790 & 0.8043 & 0.5932 & 0.0874 & 0.0000 \\
+DegraCon-DR vs ConvNeXt-T | + Calibrated corruption aug. & 0.0081 & [-0.031, 0.045] & 0.7030 & 0.2806 & 0.7170 & 0.0242 & 0.0000 \\
+DegraCon-DR vs ConvNeXt-T | + Consistency (ordinal EMD) & -0.0036 & [-0.029, 0.025] & 0.7670 & 1.0000 & 0.8951 & 0.0194 & 0.0000 \\
+DegraCon-DR vs ConvNeXt-T | + Consistency (KL) & -0.0143 & [-0.044, 0.012] & 0.2870 & 0.7493 & 0.7952 & 0.0029 & 0.0530 \\
+DegraCon-DR vs ConvNeXt-T | + Ordinal EMD loss & -0.0079 & [-0.042, 0.025] & 0.6490 & 0.7310 & 0.9069 & 0.1010 & 0.0000 \\
+DegraCon-DR vs ConvNeXt-T | + Random corruption aug. & 0.0153 & [-0.023, 0.060] & 0.4440 & 0.0784 & 0.6448 & 0.0465 & 0.0000 \\
+DegraCon-DR vs DenseNet-121 | Baseline (CE) & 0.0553 & [0.009, 0.107] & 0.0160 & 0.3557 & 0.0613 & 0.2004 & 0.0000 \\
+DegraCon-DR vs EfficientNet-B3 | Baseline (CE) & 0.0547 & [0.007, 0.108] & 0.0220 & 0.3742 & 0.0454 & 0.1521 & 0.0000 \\
+DegraCon-DR vs EfficientNet-B3 | DegraCon-DR (full) & 0.0268 & [-0.012, 0.068] & 0.1750 & 0.5716 & 0.4674 & 0.0857 & 0.0000 \\
+DegraCon-DR vs EfficientNet-B3 | + Random corruption aug. & 0.0407 & [-0.002, 0.088] & 0.0620 & 0.8199 & 0.0811 & 0.0681 & 0.0000 \\
+DegraCon-DR vs ResNet-50 | Baseline (CE) & 0.0300 & [-0.011, 0.075] & 0.1740 & 0.0198 & 0.0760 & 0.3024 & 0.0000 \\
+DegraCon-DR vs Swin-T | Baseline (CE) & 0.0075 & [-0.036, 0.049] & 0.7750 & 1.0000 & 0.1562 & 0.0736 & 0.0000 \\
+DegraCon-DR vs ViT-S/16 | Baseline (CE) & 0.0254 & [-0.018, 0.068] & 0.2600 & 0.0103 & 0.3802 & 0.1089 & 0.0000 \\
+\bottomrule
+\end{tabular}}
+\end{table}

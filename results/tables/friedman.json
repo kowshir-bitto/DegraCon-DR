@@ -1,0 +1,15 @@
+{
+ "friedman_chi2": 171.6857142857143,
+ "friedman_p": 1.9743158186670534e-34,
+ "n_conditions": 50,
+ "avg_rank": {
+  "base": 5.5,
+  "cal": 4.26,
+  "cal_emd": 3.76,
+  "cal_kl": 1.76,
+  "degracon": 1.9,
+  "ord": 5.76,
+  "rand": 5.06
+ },
+ "CD": 1.2741136213069852
+}

@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Ablation study (ConvNeXt-T backbone), clean test set.}
+\label{tab:T3\_ablation}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Method & QWK & QWK\_95CI & Acc & F1 & AUC & AUC\_ref & Sens\_ref & Spec\_ref \\
+\midrule
+Baseline (CE) & 0.8857 & [0.844, 0.919] & 0.7900 & 0.6559 & 0.9379 & 0.9839 & 0.9451 & 0.9153 \\
++ Ordinal EMD loss & 0.8945 & [0.856, 0.923] & 0.7925 & 0.5810 & 0.9316 & 0.9865 & 0.9512 & 0.9237 \\
++ Random corruption aug. & 0.8713 & [0.821, 0.907] & 0.7400 & 0.5999 & 0.9320 & 0.9839 & 0.9573 & 0.8856 \\
++ Calibrated corruption aug. & 0.8785 & [0.838, 0.911] & 0.7600 & 0.6666 & 0.9350 & 0.9850 & 0.9024 & 0.9576 \\
++ Consistency (KL) & 0.9009 & [0.869, 0.927] & 0.7750 & 0.6862 & 0.9423 & 0.9852 & 0.9451 & 0.9576 \\
++ Consistency (ordinal EMD) & 0.8902 & [0.848, 0.923] & 0.7850 & 0.7026 & 0.9486 & 0.9864 & 0.9390 & 0.9534 \\
+DegraCon-DR (full) & 0.8866 & [0.846, 0.920] & 0.7825 & 0.6987 & 0.9398 & 0.9860 & 0.9146 & 0.9492 \\
+\bottomrule
+\end{tabular}}
+\end{table}

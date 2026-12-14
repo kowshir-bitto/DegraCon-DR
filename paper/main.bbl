@@ -1,0 +1,294 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi:\discretionary{}{}{}#1}\else
+  \providecommand{\doi}{doi:\discretionary{}{}{}\begingroup
+  \urlstyle{rm}\Url}\fi
+\providecommand{\eprint}[2][]{\url{#2}}
+
+\bibitem{teo2021global}
+\textsc{Teo, Z.L.}, \textsc{Tham, Y.C.}, \textsc{Yu, M.}, \textsc{Chee, M.L.},
+  \textsc{Rim, T.H.}, \textsc{Cheung, N.} \emph{et~al.} (2021) Global
+  prevalence of diabetic retinopathy and projection of burden through 2045.
+  \emph{Ophthalmology} \textbf{128}(11): 1580--1591.
+  \doi{10.1016/j.ophtha.2021.04.027}.
+
+\bibitem{bangladesh_dr}
+\textsc{Muqit, M.M.K.}, \textsc{Kourgialis, N.}, \textsc{Jackson-deGraffenried,
+  M.}, \textsc{Talukder, Z.}, \textsc{Khetran, E.R.}, \textsc{Rahman, A.}
+  \emph{et~al.} (2019) Trends in diabetic retinopathy, visual acuity, and
+  treatment outcomes for patients living with diabetes in a fundus
+  photograph--based diabetic retinopathy screening program in {Bangladesh}.
+  \emph{JAMA Network Open} \textbf{2}(11): e1916285.
+  \doi{10.1001/jamanetworkopen.2019.16285}.
+
+\bibitem{gulshan2016development}
+\textsc{Gulshan, V.}, \textsc{Peng, L.}, \textsc{Coram, M.}, \textsc{Stumpe,
+  M.C.}, \textsc{Wu, D.}, \textsc{Narayanaswamy, A.} \emph{et~al.} (2016)
+  Development and validation of a deep learning algorithm for detection of
+  diabetic retinopathy in retinal fundus photographs. \emph{JAMA}
+  \textbf{316}(22): 2402--2410. \doi{10.1001/jama.2016.17216}.
+
+\bibitem{ting2017development}
+\textsc{Ting, D.S.W.}, \textsc{Cheung, C.Y.L.}, \textsc{Lim, G.}, \textsc{Tan,
+  G.S.W.}, \textsc{Quang, N.D.}, \textsc{Gan, A.} \emph{et~al.} (2017)
+  Development and validation of a deep learning system for diabetic retinopathy
+  and related eye diseases using retinal images from multiethnic populations
+  with diabetes. \emph{JAMA} \textbf{318}(22): 2211--2223.
+  \doi{10.1001/jama.2017.18152}.
+
+\bibitem{rajalakshmi2018automated}
+\textsc{Rajalakshmi, R.}, \textsc{Subashini, R.}, \textsc{Anjana, R.M.} and
+  \textsc{Mohan, V.} (2018) Automated diabetic retinopathy detection in
+  smartphone-based fundus photography using artificial intelligence. \emph{Eye}
+  \textbf{32}(6): 1138--1144. \doi{10.1038/s41433-018-0064-9}.
+
+\bibitem{fu2019eyeq}
+\textsc{Fu, H.}, \textsc{Wang, B.}, \textsc{Shen, J.}, \textsc{Cui, S.},
+  \textsc{Xu, Y.}, \textsc{Liu, J.} and \textsc{Shao, L.} (2019) Evaluation of
+  retinal image quality assessment networks in different color-spaces. In
+  \emph{Medical Image Computing and Computer Assisted Intervention -- MICCAI
+  2019} (Springer), \emph{Lecture Notes in Computer Science} \textbf{11764}:
+  48--56. \doi{10.1007/978-3-030-32239-7_6}.
+
+\bibitem{handheld_quality}
+\textsc{Davila, J.R.}, \textsc{Sengupta, S.S.}, \textsc{Niziol, L.M.},
+  \textsc{Sindal, M.D.}, \textsc{Besirli, C.G.}, \textsc{Upadhyaya, S.}
+  \emph{et~al.} (2017) Predictors of photographic quality with a handheld
+  nonmydriatic fundus camera used for screening of vision-threatening diabetic
+  retinopathy. \emph{Ophthalmologica} \textbf{238}(1--2): 89--99.
+  \doi{10.1159/000475773}.
+
+\bibitem{liu2022deepdrid}
+\textsc{Liu, R.}, \textsc{Wang, X.}, \textsc{Wu, Q.}, \textsc{Dai, L.},
+  \textsc{Fang, X.}, \textsc{Yan, T.} \emph{et~al.} (2022) {DeepDRiD}: Diabetic
+  retinopathy---grading and image quality estimation challenge. \emph{Patterns}
+  \textbf{3}(6): 100512. \doi{10.1016/j.patter.2022.100512}.
+
+\bibitem{hendrycks2019benchmarking}
+\textsc{Hendrycks, D.} and \textsc{Dietterich, T.} (2019) Benchmarking neural
+  network robustness to common corruptions and perturbations. In
+  \emph{International Conference on Learning Representations (ICLR)}.
+  \urlprefix\url{https://openreview.net/forum?id=HJz6tiCqYm}.
+
+\bibitem{quality_impact}
+\textsc{Yip, M.Y.T.}, \textsc{Lim, G.}, \textsc{Lim, Z.W.}, \textsc{Nguyen,
+  Q.D.}, \textsc{Chong, C.C.Y.}, \textsc{Yu, M.} \emph{et~al.} (2020) Technical
+  and imaging factors influencing performance of deep learning systems for
+  diabetic retinopathy. \emph{npj Digital Medicine} \textbf{3}: 40.
+  \doi{10.1038/s41746-020-0247-1}.
+
+\bibitem{fiqguided}
+\textsc{Zhou, K.}, \textsc{Gu, Z.}, \textsc{Li, A.}, \textsc{Cheng, J.},
+  \textsc{Gao, S.} and \textsc{Liu, J.} (2018) Fundus image quality-guided
+  diabetic retinopathy grading. In \emph{Computational Pathology and Ophthalmic
+  Medical Image Analysis (COMPAY 2018 and OMIA 2018, held in conjunction with
+  MICCAI 2018)} (Springer), \emph{Lecture Notes in Computer Science}
+  \textbf{11039}: 245--252. \doi{10.1007/978-3-030-00949-6_29}.
+
+\bibitem{corruptionaware}
+\textsc{Ahmad, A.}, \textsc{Abbas, A.}, \textsc{Khan, A.}, \textsc{Saeed, A.}
+  and \textsc{Naeem, A.} (2026), Optical degradation and corruption-aware
+  training of convolutional neural networks for diabetic retinopathy grading,
+  Research Square preprint (Version 1). \doi{10.21203/rs.3.rs-12003859/v1}.
+  Preprint, not peer reviewed.
+
+\bibitem{hendrycks2020augmix}
+\textsc{Hendrycks, D.}, \textsc{Mu, N.}, \textsc{Cubuk, E.D.}, \textsc{Zoph,
+  B.}, \textsc{Gilmer, J.} and \textsc{Lakshminarayanan, B.} (2020) {AugMix}: A
+  simple data processing method to improve robustness and uncertainty. In
+  \emph{International Conference on Learning Representations (ICLR)}.
+  \urlprefix\url{https://openreview.net/forum?id=S1gmrxHFvB}.
+
+\bibitem{lowquality2025}
+\textsc{Xia, Z.}, \textsc{Pu, L.}, \textsc{Tan, J.} and \textsc{Shu, Y.} (2025)
+  Multi-task collaborative learning for robust diabetic retinopathy grading on
+  low-quality fundus images. In \emph{Proceedings of the 22nd ACM International
+  Conference on Computing Frontiers (CF '25)} (ACM): 38--46.
+  \doi{10.1145/3719276.3725189}.
+
+\bibitem{hou2016squared}
+\textsc{Hou, L.}, \textsc{Yu, C.P.} and \textsc{Samaras, D.} (2016) Squared
+  earth mover's distance-based loss for training deep neural networks.
+  \emph{arXiv preprint arXiv:1611.05916} \doi{10.48550/arXiv.1611.05916}.
+
+\bibitem{zhou2016cam}
+\textsc{Zhou, B.}, \textsc{Khosla, A.}, \textsc{Lapedriza, A.}, \textsc{Oliva,
+  A.} and \textsc{Torralba, A.} (2016) Learning deep features for
+  discriminative localization. In \emph{Proceedings of the IEEE Conference on
+  Computer Vision and Pattern Recognition (CVPR)}: 2921--2929.
+  \doi{10.1109/CVPR.2016.319}.
+
+\bibitem{liu2022convnext}
+\textsc{Liu, Z.}, \textsc{Mao, H.}, \textsc{Wu, C.Y.}, \textsc{Feichtenhofer,
+  C.}, \textsc{Darrell, T.} and \textsc{Xie, S.} (2022) A {ConvNet} for the
+  2020s. In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition (CVPR)}: 11966--11976.
+  \doi{10.1109/CVPR52688.2022.01167}.
+
+\bibitem{chattopadhay2018gradcampp}
+\textsc{Chattopadhay, A.}, \textsc{Sarkar, A.}, \textsc{Howlader, P.} and
+  \textsc{Balasubramanian, V.N.} (2018) {Grad-CAM++}: Generalized
+  gradient-based visual explanations for deep convolutional networks. In
+  \emph{Proceedings of the IEEE Winter Conference on Applications of Computer
+  Vision (WACV)}: 839--847. \doi{10.1109/WACV.2018.00097}.
+
+\bibitem{petsiuk2018rise}
+\textsc{Petsiuk, V.}, \textsc{Das, A.} and \textsc{Saenko, K.} (2018) {RISE}:
+  Randomized input sampling for explanation of black-box models. In
+  \emph{Proceedings of the British Machine Vision Conference (BMVC)}.
+  \urlprefix\url{http://bmvc2018.org/contents/papers/1064.pdf}.
+
+\bibitem{wilkinson2003proposed}
+\textsc{Wilkinson, C.P.}, \textsc{Ferris, F.L.}, \textsc{Klein, R.E.},
+  \textsc{Lee, P.P.}, \textsc{Agardh, C.D.}, \textsc{Davis, M.}, \textsc{Dills,
+  D.} \emph{et~al.} (2003) Proposed international clinical diabetic retinopathy
+  and diabetic macular edema disease severity scales. \emph{Ophthalmology}
+  \textbf{110}(9): 1677--1682. \doi{10.1016/S0161-6420(03)00475-5}.
+
+\bibitem{he2016resnet}
+\textsc{He, K.}, \textsc{Zhang, X.}, \textsc{Ren, S.} and \textsc{Sun, J.}
+  (2016) Deep residual learning for image recognition. In \emph{Proceedings of
+  the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}:
+  770--778. \doi{10.1109/CVPR.2016.90}.
+
+\bibitem{huang2017densenet}
+\textsc{Huang, G.}, \textsc{Liu, Z.}, \textsc{van~der Maaten, L.} and
+  \textsc{Weinberger, K.Q.} (2017) Densely connected convolutional networks. In
+  \emph{Proceedings of the IEEE Conference on Computer Vision and Pattern
+  Recognition (CVPR)}: 2261--2269. \doi{10.1109/CVPR.2017.243}.
+
+\bibitem{tan2019efficientnet}
+\textsc{Tan, M.} and \textsc{Le, Q.V.} (2019) {EfficientNet}: Rethinking model
+  scaling for convolutional neural networks. In \emph{Proceedings of the 36th
+  International Conference on Machine Learning (ICML)} (PMLR),
+  \emph{Proceedings of Machine Learning Research}~\textbf{97}: 6105--6114.
+  \urlprefix\url{https://proceedings.mlr.press/v97/tan19a.html}.
+
+\bibitem{dosovitskiy2021vit}
+\textsc{Dosovitskiy, A.}, \textsc{Beyer, L.}, \textsc{Kolesnikov, A.},
+  \textsc{Weissenborn, D.}, \textsc{Zhai, X.}, \textsc{Unterthiner, T.}
+  \emph{et~al.} (2021) An image is worth 16x16 words: Transformers for image
+  recognition at scale. In \emph{International Conference on Learning
+  Representations (ICLR)}.
+  \urlprefix\url{https://openreview.net/forum?id=YicbFdNTTy}.
+
+\bibitem{liu2021swin}
+\textsc{Liu, Z.}, \textsc{Lin, Y.}, \textsc{Cao, Y.}, \textsc{Hu, H.},
+  \textsc{Wei, Y.}, \textsc{Zhang, Z.}, \textsc{Lin, S.} \emph{et~al.} (2021)
+  Swin transformer: Hierarchical vision transformer using shifted windows. In
+  \emph{Proceedings of the IEEE/CVF International Conference on Computer Vision
+  (ICCV)}: 9992--10002. \doi{10.1109/ICCV48922.2021.00986}.
+
+\bibitem{crossfield}
+\textsc{Hou, J.}, \textsc{Xu, J.}, \textsc{Xiao, F.}, \textsc{Zhao, R.W.},
+  \textsc{Zhang, Y.}, \textsc{Zou, H.}, \textsc{Lu, L.} \emph{et~al.} (2022)
+  Cross-field transformer for diabetic retinopathy grading on two-field fundus
+  images. In \emph{Proceedings of the IEEE International Conference on
+  Bioinformatics and Biomedicine (BIBM)}: 985--990.
+  \doi{10.1109/BIBM55620.2022.9995459}.
+
+\bibitem{dg_dr}
+\textsc{Galappaththige, C.J.}, \textsc{Kuruppu, G.} and \textsc{Khan, M.H.}
+  (2024) Generalizing to unseen domains in diabetic retinopathy classification.
+  In \emph{Proceedings of the IEEE/CVF Winter Conference on Applications of
+  Computer Vision (WACV)}: 7670--7680. \doi{10.1109/WACV57701.2024.00751}.
+
+\bibitem{shen2020modeling}
+\textsc{Shen, Z.}, \textsc{Fu, H.}, \textsc{Shen, J.} and \textsc{Shao, L.}
+  (2021) Modeling and enhancing low-quality retinal fundus images. \emph{IEEE
+  Transactions on Medical Imaging} \textbf{40}(3): 996--1006.
+  \doi{10.1109/TMI.2020.3043495}.
+
+\bibitem{sohn2020fixmatch}
+\textsc{Sohn, K.}, \textsc{Berthelot, D.}, \textsc{Li, C.L.}, \textsc{Zhang,
+  Z.}, \textsc{Carlini, N.}, \textsc{Cubuk, E.D.} \emph{et~al.} (2020)
+  {FixMatch}: Simplifying semi-supervised learning with consistency and
+  confidence. In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, ~\textbf{33}: 596--608.
+
+\bibitem{cao2020coral}
+\textsc{Cao, W.}, \textsc{Mirjalili, V.} and \textsc{Raschka, S.} (2020) Rank
+  consistent ordinal regression for neural networks with application to age
+  estimation. \emph{Pattern Recognition Letters} \textbf{140}: 325--331.
+  \doi{10.1016/j.patrec.2020.11.008}.
+
+\bibitem{cohen1968weighted}
+\textsc{Cohen, J.} (1968) Weighted kappa: Nominal scale agreement provision for
+  scaled disagreement or partial credit. \emph{Psychological Bulletin}
+  \textbf{70}(4): 213--220. \doi{10.1037/h0026256}.
+
+\bibitem{selvaraju2017gradcam}
+\textsc{Selvaraju, R.R.}, \textsc{Cogswell, M.}, \textsc{Das, A.},
+  \textsc{Vedantam, R.}, \textsc{Parikh, D.} and \textsc{Batra, D.} (2017)
+  {Grad-CAM}: Visual explanations from deep networks via gradient-based
+  localization. In \emph{Proceedings of the IEEE International Conference on
+  Computer Vision (ICCV)}: 618--626. \doi{10.1109/ICCV.2017.74}.
+
+\bibitem{deng2009imagenet}
+\textsc{Deng, J.}, \textsc{Dong, W.}, \textsc{Socher, R.}, \textsc{Li, L.J.},
+  \textsc{Li, K.} and \textsc{Fei-Fei, L.} (2009) {ImageNet}: A large-scale
+  hierarchical image database. In \emph{Proceedings of the IEEE Conference on
+  Computer Vision and Pattern Recognition (CVPR)}: 248--255.
+  \doi{10.1109/CVPR.2009.5206848}.
+
+\bibitem{paszke2019pytorch}
+\textsc{Paszke, A.}, \textsc{Gross, S.}, \textsc{Massa, F.}, \textsc{Lerer,
+  A.}, \textsc{Bradbury, J.}, \textsc{Chanan, G.} \emph{et~al.} (2019)
+  {PyTorch}: An imperative style, high-performance deep learning library. In
+  \emph{Advances in Neural Information Processing Systems (NeurIPS)},
+  ~\textbf{32}.
+  \urlprefix\url{https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html}.
+
+\bibitem{wightman2019timm}
+\textsc{Wightman, R.} (2019), {PyTorch} image models,
+  \url{https://github.com/huggingface/pytorch-image-models}.
+  \doi{10.5281/zenodo.4414861}.
+
+\bibitem{loshchilov2019adamw}
+\textsc{Loshchilov, I.} and \textsc{Hutter, F.} (2019) Decoupled weight decay
+  regularization. In \emph{International Conference on Learning Representations
+  (ICLR)}. \urlprefix\url{https://openreview.net/forum?id=Bkg6RiCqY7}.
+
+\bibitem{smith2019superconvergence}
+\textsc{Smith, L.N.} and \textsc{Topin, N.} (2019) Super-convergence: very fast
+  training of neural networks using large learning rates. In \emph{Artificial
+  Intelligence and Machine Learning for Multi-Domain Operations Applications}
+  (SPIE), \emph{Proceedings of SPIE} \textbf{11006}: 1100612.
+  \doi{10.1117/12.2520589}.
+
+\bibitem{efron1994bootstrap}
+\textsc{Efron, B.} and \textsc{Tibshirani, R.J.} (1994) \emph{An Introduction
+  to the Bootstrap}, \emph{Monographs on Statistics and Applied
+  Probability}~\textbf{57} (New York: Chapman and Hall/CRC).
+  \doi{10.1201/9780429246593}.
+
+\bibitem{mcnemar1947note}
+\textsc{McNemar, Q.} (1947) Note on the sampling error of the difference
+  between correlated proportions or percentages. \emph{Psychometrika}
+  \textbf{12}(2): 153--157. \doi{10.1007/BF02295996}.
+
+\bibitem{delong1988comparing}
+\textsc{DeLong, E.R.}, \textsc{DeLong, D.M.} and \textsc{Clarke-Pearson, D.L.}
+  (1988) Comparing the areas under two or more correlated receiver operating
+  characteristic curves: A nonparametric approach. \emph{Biometrics}
+  \textbf{44}(3): 837--845. \doi{10.2307/2531595}.
+
+\bibitem{sun2014fast}
+\textsc{Sun, X.} and \textsc{Xu, W.} (2014) Fast implementation of {DeLong}'s
+  algorithm for comparing the areas under correlated receiver operating
+  characteristic curves. \emph{IEEE Signal Processing Letters} \textbf{21}(11):
+  1389--1393. \doi{10.1109/LSP.2014.2337313}.
+
+\bibitem{demsar2006statistical}
+\textsc{Dem{\v{s}}ar, J.} (2006) Statistical comparisons of classifiers over
+  multiple data sets. \emph{Journal of Machine Learning Research} \textbf{7}:
+  1--30. \urlprefix\url{https://jmlr.org/papers/v7/demsar06a.html}.
+
+\bibitem{vandermaaten2008tsne}
+\textsc{van~der Maaten, L.} and \textsc{Hinton, G.} (2008) Visualizing data
+  using t-{SNE}. \emph{Journal of Machine Learning Research} \textbf{9}(86):
+  2579--2605. \urlprefix\url{https://jmlr.org/papers/v9/vandermaaten08a.html}.
+
+\end{thebibliography}

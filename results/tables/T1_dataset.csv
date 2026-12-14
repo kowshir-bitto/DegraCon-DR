@@ -1,0 +1,4 @@
+Split,Grade 0,Grade 1,Grade 2,Grade 3,Grade 4,Poor quality (%),Patients,Images
+train,540,140,234,214,72,52.0,300,1200
+val,174,46,92,68,20,54.5,100,400
+test,200,36,72,72,20,55.0,100,400

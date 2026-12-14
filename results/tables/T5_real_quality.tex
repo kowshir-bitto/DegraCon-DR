@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{QWK on real good-quality (n=180) and poor-quality (n=220) test images.}
+\label{tab:T5\_real\_quality}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Model & QWK\_good & CI\_good & QWK\_poor & CI\_poor & gap \\
+\midrule
+DenseNet-121 | Baseline (CE) & 0.8716 & [0.805, 0.920] & 0.8055 & [0.729, 0.874] & 0.0661 \\
+EfficientNet-B3 | Baseline (CE) & 0.8539 & [0.795, 0.902] & 0.8181 & [0.739, 0.886] & 0.0358 \\
+EfficientNet-B3 | + Random corruption aug. & 0.8826 & [0.837, 0.921] & 0.8238 & [0.745, 0.888] & 0.0589 \\
+EfficientNet-B3 | DegraCon-DR (full) & 0.8895 & [0.845, 0.925] & 0.8418 & [0.772, 0.898] & 0.0477 \\
+ViT-S/16 | Baseline (CE) & 0.8612 & [0.808, 0.903] & 0.8611 & [0.805, 0.908] & 0.0001 \\
+ResNet-50 | Baseline (CE) & 0.8476 & [0.780, 0.902] & 0.8626 & [0.802, 0.914] & -0.0150 \\
+ConvNeXt-T | + Calibrated corruption aug. & 0.9012 & [0.863, 0.933] & 0.8645 & [0.802, 0.913] & 0.0367 \\
+Swin-T | Baseline (CE) & 0.8995 & [0.858, 0.935] & 0.8665 & [0.806, 0.919] & 0.0330 \\
+ConvNeXt-T | Baseline (CE) & 0.9083 & [0.869, 0.940] & 0.8718 & [0.810, 0.923] & 0.0365 \\
+ConvNeXt-T | DegraCon-DR (full) & 0.9092 & [0.863, 0.946] & 0.8719 & [0.815, 0.919] & 0.0373 \\
+ConvNeXt-T | + Consistency (ordinal EMD) & 0.9088 & [0.872, 0.939] & 0.8790 & [0.817, 0.929] & 0.0298 \\
+ConvNeXt-T | + Random corruption aug. & 0.8506 & [0.787, 0.902] & 0.8838 & [0.826, 0.927] & -0.0332 \\
+ConvNeXt-T | + Consistency (KL) & 0.9176 & [0.880, 0.946] & 0.8901 & [0.846, 0.929] & 0.0275 \\
+ConvNeXt-T | + Ordinal EMD loss & 0.8812 & [0.822, 0.926] & 0.9023 & [0.852, 0.939] & -0.0210 \\
+\bottomrule
+\end{tabular}}
+\end{table}

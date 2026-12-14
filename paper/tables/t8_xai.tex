@@ -1,0 +1,18 @@
+\begin{table*}[!t]
+\centering
+\caption{Explainability and representation metrics (ConvNeXt-T).}
+\label{tab:xai}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Grad-CAM++ faithfulness (clean)} & \multicolumn{2}{c}{CAM stability (calibrated)} & Feature invariance \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){7-7}
+Model & Deletion AUC $\downarrow$ & Insertion AUC $\uparrow$ & $\rho$(CAM, Grad-CAM++) & Cosine $\uparrow$ & IoU $\uparrow$ & Cosine (blur L4) $\uparrow$ \\
+\midrule
+Baseline (CE) & 0.521 & 0.830 & 0.648 & 0.939 & 0.531 & 0.934 \\
+DegraCon-DR & 0.589 & 0.861 & 0.485 & 0.965 & 0.582 & 0.969 \\
+$p$ (Wilcoxon) & $<$0.001 & 0.009 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

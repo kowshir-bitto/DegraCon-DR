@@ -1,0 +1,28 @@
+\begin{table*}[!t]
+\centering
+\caption{Statistical comparison of DegraCon-DR (ConvNeXt-T) with every other model.}
+\label{tab:significance}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{Clean test set} & \multicolumn{2}{c}{Corruption benchmark} \\
+\cmidrule(lr){2-6}\cmidrule(l){7-8}
+Comparator & $\Delta$QWK & 95\% CI & $p_{\mathrm{boot}}$ & $p_{\mathrm{McNemar}}$ & $p_{\mathrm{DeLong}}$ & $\Delta$QWK & $p_{\mathrm{Wilcoxon}}$ \\
+\midrule
+ConvNeXt-T / Baseline (CE) & +0.001 & [-0.036, 0.039] & 0.979 & 0.804 & 0.593 & +0.087 & \textbf{$<$0.001} \\
+ConvNeXt-T / + Calibrated corruption aug. & +0.008 & [-0.031, 0.045] & 0.703 & 0.281 & 0.717 & +0.024 & \textbf{$<$0.001} \\
+ConvNeXt-T / + Consistency (ordinal EMD) & -0.004 & [-0.029, 0.025] & 0.767 & 1.000 & 0.895 & +0.019 & \textbf{$<$0.001} \\
+ConvNeXt-T / + Consistency (KL) & -0.014 & [-0.044, 0.012] & 0.287 & 0.749 & 0.795 & +0.003 & 0.053 \\
+ConvNeXt-T / + Ordinal EMD loss & -0.008 & [-0.042, 0.025] & 0.649 & 0.731 & 0.907 & +0.101 & \textbf{$<$0.001} \\
+ConvNeXt-T / + Random corruption aug. & +0.015 & [-0.023, 0.060] & 0.444 & 0.078 & 0.645 & +0.047 & \textbf{$<$0.001} \\
+DenseNet-121 / Baseline (CE) & +0.055 & [0.009, 0.107] & \textbf{0.016} & 0.356 & 0.061 & +0.200 & \textbf{$<$0.001} \\
+EfficientNet-B3 / Baseline (CE) & +0.055 & [0.007, 0.108] & \textbf{0.022} & 0.374 & \textbf{0.045} & +0.152 & \textbf{$<$0.001} \\
+EfficientNet-B3 / DegraCon-DR (full) & +0.027 & [-0.012, 0.068] & 0.175 & 0.572 & 0.467 & +0.086 & \textbf{$<$0.001} \\
+EfficientNet-B3 / + Random corruption aug. & +0.041 & [-0.002, 0.088] & 0.062 & 0.820 & 0.081 & +0.068 & \textbf{$<$0.001} \\
+ResNet-50 / Baseline (CE) & +0.030 & [-0.011, 0.075] & 0.174 & \textbf{0.020} & 0.076 & +0.302 & \textbf{$<$0.001} \\
+Swin-T / Baseline (CE) & +0.007 & [-0.036, 0.049] & 0.775 & 1.000 & 0.156 & +0.074 & \textbf{$<$0.001} \\
+ViT-S/16 / Baseline (CE) & +0.025 & [-0.018, 0.068] & 0.260 & \textbf{0.010} & 0.380 & +0.109 & \textbf{$<$0.001} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
